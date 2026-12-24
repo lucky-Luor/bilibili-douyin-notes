@@ -72,6 +72,8 @@
 
 ## ⚡ 快速开始
 
+仅需个人学习试用、暂不配置本地 Python 与 `faster-whisper` 环境时，可直接[在浏览器中运行 bilibili-douyin-notes 生成课堂笔记](https://socialistic.ai/zh/skill/bilibili-douyin-notes-4cb0c8?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink)（不调付费 API，支持输入公开视频链接或直接上传本地音视频/字幕文件；完整本机离线运行请按下方步骤安装）。
+
 ```bash
 # 一行安装（Claude Code；其他 Agent 把路径换成对应的 skills 目录）
 git clone https://github.com/lucky-Luor/bilibili-douyin-notes.git ~/.claude/skills/bilibili-douyin-notes && pip install -r ~/.claude/skills/bilibili-douyin-notes/requirements.txt
