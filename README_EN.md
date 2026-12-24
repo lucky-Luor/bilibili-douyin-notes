@@ -59,6 +59,8 @@ Video link (Bilibili / Douyin / YouTube / Xiaohongshu)
 
 ## ⚡ Quick Start
 
+To try generating personal study notes without setting up Python or `faster-whisper` locally, you can [run bilibili-douyin-notes online in the browser](https://socialistic.ai/en/skill/bilibili-douyin-notes-4cb0c8?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink) (no paid API; accepts public video links or uploaded local audio/video/subtitle files; follow the steps below for local offline runs).
+
 ```bash
 # One-line install (Claude Code; for other agents, use their skills directory)
 git clone https://github.com/lucky-Luor/bilibili-douyin-notes.git ~/.claude/skills/bilibili-douyin-notes && pip install -r ~/.claude/skills/bilibili-douyin-notes/requirements.txt
